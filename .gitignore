@@ -216,3 +216,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# venv, caches, or Playwright artifacts
+venv/
+__pycache__/
+.pytest_cache/
+test-results/
+*.pyc
